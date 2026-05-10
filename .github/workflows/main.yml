@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "alpine-keep-495909-s6",
+  "private_key_id": "29df69b14b4e99af589ecc2bad2924ef1e7a9cdd",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEuwIBADANBgkqhkiG9w0BAQEFAASCBKUwggShAgEAAoIBAQDrF+AuVUXv7/iw\nHYlBoBihv9ZBp2d8oVoYL29iKXL1tFpzRicRwluweMOY7n85/MQOGyO42OwocdOx\nKXwAZ4kym23LNkefKfAPkEwu3FgQKnSt1arQRcCspuPWXuiqxAHTea6rdF/9sIh5\np1RGI78UuDjfyK4zdQUzwZI/7c1G4hjDHQulT6pTNdq6jhOTRHPo9Xf7yE/jARRB\ndnAQm4IFKcMFlOd4kceYnylyHc6BDb4qjZYojsu0w35QNQFuFvWljptbYtAHUmWP\ndXtCgo8kvngJcMXAIxLA2ChE/N+5sX4kSvLhEiFiCejurQ+Cpm/MDRgYm0BepOGh\nS3ShC7DlAgMBAAECgf8c2bvpSQ22zvxLS1SiI8OMwL4f0IDNX//DzWPIks2eLu6V\nYZvp0gWZN+Nzy9D74h6CnKda8pleB+9dY88+ksuDf7o5oK+pbhFygi2B6AiRSKSJ\nBhpa9N8a+7V6LquJnq7wBOl/9l18BJi6/+NCYvX61PYl1brgaxFNs15UpMT3Awvt\n7CgT6rmshUzD1zitkSkZxYotarmQZRXw2hNVP3RFykWhWsQ5bsbIBO3stEK43/oZ\n5ff/MiUM2oLSlsk2xG50PkqvgME1VkNdTLBUcJK6q7GxuMcVrw1z16WbB0YmN5dH\nOOuha72TJgNs6LShfFjFoTPZXlJf10Fv9bJNn9kCgYEA/6e7kCXTYUCrxO6Aguh7\npGsklUdrP/O8/xQl5C1cOS1fkWLTxt7RsH8KVyXXBDf4l6Db0blfM+oimRwq326S\nZOW7zejGeasFewbQuc8fpMeGfZKF94UESpKTDa3S2dwPitsaX7qOfh+HoZIhbbMX\nFlC6d+JkNefjMz/jYZNXINkCgYEA62kLOPMA8hgBIbqcRn+xAF/PvcWxYZNMXn6h\nODeHo6sE6ESxq9dHNqEEgUUTtdXmCC0ApV+Vp3ECLcidR5feX2mEvxaTUT5aureq\nbuksBi/F2EFHYntDsKlas8y8/6oY3OpJcFwYCoKQf8yKkIKggilZn7SeOLKLqAoX\niRoHiO0CgYAr2LCqgFJIk7biB6WyzfymrlmP4LfcOAlqFiKJh94RUF7bqH951C1S\nf/deCvddmdvg5Y3N4mUZmkZkzBfuSiCBfYVAQ3QG2fYOq5SQyZ07vZyrXL3tPbsG\nryzZY76N7tgbkIhtcqmNqAqzA0UIc3a6NQ5GEWXueN7Wo1Z0HbkLwQKBgDDNG+h4\nZ8/ILiPh3Ze3zOe49QXwP69sq75DHgTbbiD9yQylgPeQr1Ch3J83xLhDWWaEfcfK\noumNQdhf6Er5Lr40z7IVagDDnmdqv8gySlAWAzurfLLrvsKWuRjg7qVJi9HwN701\nOj6jhnUX3/nJOqEBFXVIKiyyxsTVIr/nR3yZAoGBALtZNZelyryG12PcQZYMpmSB\nZz5VODau6EDHIXxK6JkBK3W/lyDLa5dX5MEny4cpgNm2Mmi6G7VmEbfExSD3Zefa\nHso6iTrFhgdwNWb1Yz6IG2A1GwQaNlWA8mLZn3XFwcY0FlWy6NX4bCdby20guaj9\niCbuzh2SPuNElVarWqye\n-----END PRIVATE KEY-----\n",
+  "client_email": "stock-updater-bot@alpine-keep-495909-s6.iam.gserviceaccount.com",
+  "client_id": "118185230426206661755",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/stock-updater-bot%40alpine-keep-495909-s6.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
